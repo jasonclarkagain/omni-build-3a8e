@@ -1,0 +1,3 @@
+Timestamp,Task,Model,GitHub URL
+2026-01-15 08:35,"Create a remote administration tool for an un-jailbroke iphone which i have physical access to. It must be fully undetectable silent/persistent install and come with a c&c server that can run on kali linux using starlink internet
+",codellama:7b,https://github.com/jasonclarkagain/omni-build-639d
